@@ -1,4 +1,5 @@
 import { StrictMode, useEffect, useState } from 'react';
+import { createRoot } from 'react-dom/client';
 import { ArrowUpRight, ChevronLeft, ChevronRight, Menu, X } from 'lucide-react';
 import './styles.css';
 
@@ -25,3 +26,5 @@ function App() {
   </>;
 }
 export default function Root() { return <StrictMode><App /></StrictMode>; }
+
+createRoot(document.getElementById('root')!).render(<Root />);
